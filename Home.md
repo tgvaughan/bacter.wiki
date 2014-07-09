@@ -1,1 +1,1 @@
-Welcome to the ARGBEAST wiki!
+Welcome to the BACTER wiki!
