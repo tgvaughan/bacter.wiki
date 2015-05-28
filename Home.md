@@ -1,1 +1,1 @@
-Welcome to the BACTER wiki!
+Welcome to the bacter wiki.
