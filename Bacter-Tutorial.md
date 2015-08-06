@@ -1,1 +1,14 @@
-This tutorial is under construction.  Check back soon!
+# Introduction
+
+Bacter is a [BEAST 2](http://www.beast2.org/) package dedicated to performing inference of bacterial sequence data.  In general, it allows for joint inference of the Ancestral Recombination Graph (ARG), recombination rates, tract lengths, substitution rate and population dynamics.  Exactly what may be inferred from a given data set depends heavily on the size of the data set, and the rates of recombination and mutation for the population under study, and the sampling procedure.
+
+# Software requirements
+
+In order to use Bacter and complete this tutorial the following software must be installed:
+
+* BEAST 2 version 2.3 or later. [http://www.beast2.org/](http://www.beast2.org/)
+* Tracer version 1.6 or later. [http://tree.bio.ed.ac.uk/software/tracer/](http://tree.bio.ed.ac.uk/software/tracer/)
+
+# Installation
+
+Bacter is easily installed via the BEAUti package manager.
