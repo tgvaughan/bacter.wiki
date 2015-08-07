@@ -14,3 +14,9 @@ In order to use Bacter and complete this tutorial the following software must be
 Bacter is easily installed via the BEAUti package manager.  To do this, run BEAUti and select "Manage Packages" from the File menu:
 
 [[images/beauti.png]]
+
+Then, ensure the "bacter" package is highlighted before pressing the "Install/Upgrade" button:
+
+[[images/package_manager.png]]
+
+That's it!  Bacter is now installed.
