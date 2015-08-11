@@ -19,4 +19,8 @@ Then, ensure the "bacter" package is highlighted before pressing the "Install/Up
 
 [[images/package_manager.png]]
 
-That's it!  Bacter is now installed.
+That's it!  Bacter is now installed.  It is a good idea to restart BEAUti at this point.
+
+# Setting up an analysis
+
+Once BEAUti is open, the first thing that must be done is to switch to the Bacter template.  To do this, open the file menu and from the Template submenu select "Bacter".
