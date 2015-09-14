@@ -97,9 +97,10 @@ The priors panel should now look similar to the following:
 
 Finally, switch to the MCMC panel and change the chain length to 2000000.
 
-Once your analysis is set up, select File->Save, choose a sensible file
-name (for example `bacter_tutorial.xml`), and press the Save button to
-produce the BEAST input XML.
+Once your analysis is set up, select File->Save, navigate to the directory you
+wish the analysis XML to be written to, give it a sensible file name (for
+example `bacter_tutorial.xml`), and press the Save button to produce the BEAST
+input XML.
 
 # Running the analysis
 
@@ -114,3 +115,26 @@ The analysis we've set up should take just under an hour to complete on a
 modern computer.
 
 # Analyzing the results
+
+During the analysis results are written to several files which can usually
+located in the same directory as the directory containin the input XML.  These are:
+
+1. The **log** file, which ends in the extension `.log` and contains sampled parameter values,
+2. The **tree** file, which ends in the extension `.trees` and contains sampled ARGs.
+
+## Parameter posteriors
+
+To examine the sampled parameter posteriors, open Tracer and load the log file.
+In our example analysis, the main parameters we're interested in are the
+population growth rate and final size.  The data were simulated under an
+exponential growth model with rate 0.5 (per unit time) and final effective size
+5.0.  Both these values are well within the 95% HPD intervals for the
+corresponding inferred parameters:
+
+[[images/tracer.png]]
+
+Note that the ESS for the likelihood is still quite small and should probably
+be run for a while longer before the results are considered completely
+trustworthy. 
+
+### ARG posterior
