@@ -133,8 +133,8 @@ corresponding inferred parameters:
 
 [[images/tracer.png]]
 
-Note that the ESS for the likelihood is still quite small and should probably
-be run for a while longer before the results are considered completely
-trustworthy. 
+Note that the ESS for the likelihood is still quite small.  This indicates that
+the chain should probably be run for a while longer before the results are
+considered completely trustworthy. 
 
 ### ARG posterior
