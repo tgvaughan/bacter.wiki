@@ -75,3 +75,5 @@ substitution model.
 
 Open the Clock Model panel and set the clock rate to the true value of 0.005.
 (We cannot estimate this parameter without serially sampled sequence data.)
+
+[[images/clock_rate.png]]
