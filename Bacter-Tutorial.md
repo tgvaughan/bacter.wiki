@@ -156,6 +156,8 @@ clicking on the buttons in the lower-left corner of the window with your mouse.
 Further information about using IcyTree can be found by selecting items listed
 under the Help menu.
 
+[[images/icytree.png]]
+
 ARGs are displayed in IcyTree in a particular way.  The solid lines depict
 lineages belonging to the clonal frame, while dashed edges representing the
 topology changes imposed on the clonal frame by conversions.
