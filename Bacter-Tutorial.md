@@ -38,6 +38,15 @@ Once BEAUti is open, the first thing that must be done is to switch to the
 Bacter template.  To do this, open the file menu and from the Template submenu
 select "Bacter".
 
+[[images/template.png]]
+
 Once the appropriate template is set, we can load our sequence data.  In this tutorial
 we will be performing an inference based on simulated data that is distributed with
-Bacter.  To load this data, 
+Bacter.  To load this data, first change BEAUti's working directory to that of the
+installed bacter package by selecting File->Set working dir->bacter.  (This step is
+**only** useful when loading data/XMLs distributed with packages.)
+
+[[images/setwd.png]]
+
+Then, select File->Add Alignment, navigate to the `examples/` subdirectory and
+select the file `simulated_data.fasta`.
