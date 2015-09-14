@@ -77,3 +77,20 @@ Open the Clock Model panel and set the clock rate to the true value of 0.005.
 (We cannot estimate this parameter without serially sampled sequence data.)
 
 [[images/clock_rate.png]]
+
+Now switch to the Priors panel.  As we suspect that population which gave rise
+to our data was growing exponentially, select "Coalescent Exponential
+Population" from the drop-down list of ARG priors.  Expand the tree prior by
+clicking on the arrow to the left of "Tree.t".
+
+Un-check the "estimate" checkboxes to the right of the recombination rate (Rho)
+and tract length (Delta) parameters and enter the values `1.0e-4` and `500.0`
+respectively.  Estimating these parameters can actually be quite difficult, so
+fixing them to known values is a good idea if these are available.
+
+Select log normal priors for the population growth rate and final size
+parameters, with parameters `M=0` and `S=2`.
+
+The priors panel should now look similar to the following:
+
+[[images/priors.png]]
