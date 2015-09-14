@@ -8,6 +8,10 @@ inferred from a given data set depends heavily on the size of the data set, and
 the rates of recombination and mutation for the population under study, and the
 sampling procedure.
 
+This tutorial will gently walk you through the process of using Bacter, from
+installation of the package through to jointly inferring an ARG and population
+model parameters from an example data set.
+
 # Software requirements
 
 In order to use Bacter and complete this tutorial the following software must
@@ -32,13 +36,15 @@ Then, ensure the "bacter" package is highlighted before pressing the
 That's it!  Bacter is now installed.  It is a good idea to restart BEAUti at
 this point.
 
-# Setting up an analysis
+# Choosing the Bacter BEAUti template
 
 Once BEAUti is open, the first thing that must be done is to switch to the
 Bacter template.  To do this, open the file menu and from the Template submenu
 select "Bacter".
 
 [[images/template.png]]
+
+# Loading an alignment
 
 Once the appropriate template is set, we can load our sequence data.  In this tutorial
 we will be performing an inference based on simulated data that is distributed with
@@ -49,4 +55,23 @@ installed bacter package by selecting File->Set working dir->bacter.  (This step
 [[images/setwd.png]]
 
 Then, select File->Add Alignment, navigate to the `examples/` subdirectory and
-select the file `simulated_data.fasta`.
+choose the file `simulated_data.fasta`.  This is a simulated alignment of 20
+distinct 10kb nucleotide sequences.  The alignment should now be visible as a
+new record in the table.
+
+# Setting up the analysis
+
+We will now configure the model under which the inference will be conducted.
+
+The simulated data that we've loaded was sampled contemporaneously. We can
+therefore ignore the Tip Dates panel.  When analyzing real data where the
+samples were collected at very different times you'll want to include those
+times in the analysis by modifying the contents of that panel.
+
+Furthermore, the data was simulated using a simple Jukes-Cantor substitution
+model, which is the default configuration given in the Site Model panel. When
+analyzing real data, you will likely want to use a more sophisticated
+substitution model.
+
+Open the Clock Model panel and set the clock rate to the true value of 0.005.
+(We cannot estimate this parameter without serially sampled sequence data.)
