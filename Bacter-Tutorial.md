@@ -137,4 +137,33 @@ Note that the ESS for the likelihood is still quite small.  This indicates that
 the chain should probably be run for a while longer before the results are
 considered completely trustworthy. 
 
-### ARG posterior
+### Viewing sampled ARGs
+
+The ARGs sampled during a Bacter analysis can be viewed using browser-based
+[IcyTree](http://tgvaughan.github.io/icytree) phylogenetic tree and network
+viewer. Betware that the viewer requires an up-to-date version of Firefox or
+Chrome to function correctly.
+
+To use the viewer, simply open the
+[IcyTree](http://tgvaughan.github.io/icytree) web page in a browser window,
+select File->Load from file, then choose the tree file using the file chooser.
+Alternatively, you can simply drag the tree file onto the IcyTree window.
+
+Once loaded, the first ARG in the tree file is displayed.  Use the comma and
+period (`,` and `.`) keys to step through the file one ARG at a time or the `<`
+and `>` keys to step in increments of 10%.  Navigation can also be performed by
+clicking on the buttons in the lower-left corner of the window with your mouse.
+Further information about using IcyTree can be found by selecting items listed
+under the Help menu.
+
+ARGs are displayed in IcyTree in a particular way.  The solid lines depict
+lineages belonging to the clonal frame, while dashed edges representing the
+topology changes imposed on the clonal frame by conversions.
+
+It is important to remember that ARGs at the start of the file (particularly
+the first) will likely be very different to the true ARG, as this portion of
+the file represents ARGs sampled before convergence of the MCMC to the true
+posterior. Later trees should represent individual samples drawn from the
+posterior.
+
+### Creating a summary ARG
