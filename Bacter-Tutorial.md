@@ -94,3 +94,23 @@ parameters, with parameters `M=0` and `S=2`.
 The priors panel should now look similar to the following:
 
 [[images/priors.png]]
+
+Finally, switch to the MCMC panel and change the chain length to 2000000.
+
+Once your analysis is set up, select File->Save, choose a sensible file
+name (for example `bacter_tutorial.xml`), and press the Save button to
+produce the BEAST input XML.
+
+# Running the analysis
+
+Run the analysis just as you would any other BEAST 2 analysis.  That is,
+
+1. Start BEAST 2.
+2. Select the XML you produced in the previous section from the file selection dialog box.
+
+Once BEAST is running, you should see output periodically printed to standard
+out (if you're running BEAST from a terminal emulator) or the output window.
+The analysis we've set up should take just under an hour to complete on a
+modern computer.
+
+# Analyzing the results
