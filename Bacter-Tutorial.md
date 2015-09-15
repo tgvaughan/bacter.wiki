@@ -218,7 +218,7 @@ now look like the following image:
 
 [[images/acgannotator.png]]
 
-Pressing the "Run" button will bring up an additional window which will report
+Pressing the "Analyze" button will bring up an additional window which will report
 on the progress of creating the summary tree.  As there are only a few hundred
 ARGs present in our log file, this process should only take a few seconds.
 Once it is complete, press the Close button.  You can also exit the AppStore.
@@ -236,7 +236,7 @@ simulated data:
 
 [[images/truth.png]]
 
-By examining these two figures, it is clear that although the inference has
+Although the inference has
 recovered many features of the true ARG, fewer features appear in the summary
 than were present in reality.  This is a side-effect of the summary procedure,
 which includes only those features that have adequate support.  Features in
