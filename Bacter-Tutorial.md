@@ -242,7 +242,8 @@ in the summary.
 # Wrapping up
 
 In this tutorial we have demonstrated some of the basic functionality of
-Bacter.  However, this is not a complete overview.  Topics which have been omitted from this tutorial include:
+Bacter.  However, this is not a complete overview.  Topics which have been
+omitted from this tutorial include:
 
 1. conversion rate and expected tract length inference,
 2. non-parametric inference of population dynamics (Bayesian Skyline Plots from ARGs),
