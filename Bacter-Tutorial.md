@@ -137,7 +137,7 @@ Note that the ESS for the likelihood is still quite small.  This indicates that
 the chain should probably be run for a while longer before the results are
 considered completely trustworthy.
 
-### Viewing sampled ARGs
+## Viewing sampled ARGs
 
 The ARGs sampled during a Bacter analysis can be viewed using browser-based
 [IcyTree](http://tgvaughan.github.io/icytree) phylogenetic tree and network
@@ -168,7 +168,7 @@ the file represents ARGs sampled before convergence of the MCMC to the true
 posterior. Later trees should represent individual samples drawn from the
 posterior.
 
-### Creating a summary ARG
+## Creating a summary ARG
 
 Individual ARGs sampled from the posterior are poor representations of the
 inference result at best, and at worst they may be completely misleading.  This
@@ -219,10 +219,11 @@ on the progress of creating the summary tree.  As there are only a few hundred
 ARGs present in our log file, this process should only take a few seconds.
 Once it is complete, press the Close button.  You can also exit the AppStore.
 
-Loading the file `summary.tree` in IcyTree should produce something similar to the
-following figure.  (Edges have been coloured by "locus" and recombinant edges
-labelled with the sites affected by the conversion. Error bars indicating the
-node age 95% HPD intervals have also been included.)
+Loading the file `summary.tree` in IcyTree should produce something similar to
+the following figure.  (Edges have been coloured by "locus", the opacity of
+recombinant edges indicates their posterior support and they have been labelled
+with the sites affected by the corresponding conversion. Error bars indicating
+the node age 95% HPD intervals have also been included.)
 
 [[images/summary_errorbars.png]]
 
@@ -237,3 +238,14 @@ than were present in reality.  This is a side-effect of the summary procedure,
 which includes only those features that have adequate support.  Features in
 the original which did not produce a strong signal in the data do not appear
 in the summary.
+
+# Wrapping up
+
+In this tutorial we have demonstrated some of the basic functionality of
+Bacter.  However, this is not a complete overview.  Topics which have been omitted from this tutorial include:
+
+1. conversion rate and expected tract length inference,
+2. non-parametric inference of population dynamics (Bayesian Skyline Plots from ARGs),
+3. dealing with multi-locus data sets.
+
+These topics will be covered by future tutorials.
