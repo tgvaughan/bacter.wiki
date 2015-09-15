@@ -170,6 +170,10 @@ posterior.
 
 ## Creating a summary ARG
 
+**Warning: The summary tool described in this section works only with BEAST
+2.3.1 and later. This version is slated for release sometime over the coming
+weeks.**
+
 Individual ARGs sampled from the posterior are poor representations of the
 inference result at best, and at worst they may be completely misleading.  This
 is because they contain no indication in the uncertainty inherent in what the
